@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing may be loaded from or sent to another host. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b2a6b%27/%3E%3Cpath d=%27M9 11h14M16 11v12%27 stroke=%27%23fff%27 stroke-width=%273.2%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' https://tracebook-licence.tracebook.workers.dev; base-uri 'none'; form-action 'none'">
+<title>Tracebook</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the case</a>
+<div class="shell" id="shell">
+  <aside class="side" aria-label="Tracebook">
+    <div class="brand"><span class="mark" aria-hidden="true"></span><span>Tracebook</span></div>
+    <nav id="nav" class="nav" role="tablist" aria-orientation="vertical" aria-label="Case views"></nav>
+    <div class="sidefoot">
+      <div class="local" id="privacy"><span class="dot" aria-hidden="true"></span>Local only. Nothing is uploaded.</div>
+      <div id="pilotNote" class="pilotnote"></div>
+    </div>
+  </aside>
+  <div class="col">
+    <header id="top">
+      <input id="caseName" class="casename" aria-label="Case name" placeholder="Untitled case" autocomplete="off">
+      <span id="sampleTag" class="tag" hidden>Synthetic sample</span>
+      <span id="meta" class="meta"></span>
+      <span class="grow"></span>
+      <label class="keydate">Key date <input type="date" id="keyDate" aria-describedby="keyHelp"></label>
+      <button id="btnAdd">Add statements</button>
+      <div class="menu">
+        <button id="btnExport" class="primary" aria-haspopup="true" aria-expanded="false" aria-controls="exportMenu">Export ▾</button>
+        <div id="exportMenu" class="menulist" hidden>
+          <button data-x="xlsx">Excel workbook (.xlsx)</button>
+          <button data-x="csv">Ledger only (.csv)</button>
+          <button data-x="print">Printable summary</button>
+          <hr>
+          <button data-x="report">Pilot report (text you can copy)</button>
+          <hr>
+          <button data-x="save">Save case file</button>
+          <button data-x="open">Open case file</button>
+          <hr>
+          <button data-x="clear" class="danger">Close this case</button>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer>
+      <span id="keyHelp">Key date: spending is averaged per month before and from this date (for example the date of separation).</span>
+      <span>Working paper, not legal or accounting advice. Check rows against the source pages.</span>
+    </footer>
+  </div>
+</div>
+<input type="file" id="filePick" accept="application/pdf,.pdf" multiple hidden>
+<input type="file" id="casePick" accept="application/json,.json" hidden>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+<section id="report" aria-hidden="true"></section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Tracebook pilot site. All rights reserved. This repository holds only the built site.
+Third-party libraries in app/vendor keep their own licences (pdf.js, tesseract.js: Apache-2.0).
+The sample case is invented data.

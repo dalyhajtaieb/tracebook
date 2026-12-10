@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#ffffff"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b2a6b%27/%3E%3Cpath d=%27M9 11h14M16 11v12%27 stroke=%27%23fff%27 stroke-width=%273.2%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<title>Tracebook guide</title><link rel="stylesheet" href="/site.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Tracebook</a><span class="grow"></span><a class="nav" href="/#pricing">Pricing</a><a class="nav" href="/guide.html">Guide</a><a class="btn primary" href="/app/">Open the app</a></div></header>
+<main class="wrap"><div style="margin-top:26px"><h1>Tracebook quick start</h1>
+<p>Tracebook reads bank and credit card statements for one case, proves each statement against its own printed balances, and shows what is missing. It runs in your browser. <strong>Your files are not uploaded.</strong></p>
+<h2>First result in about a minute</h2>
+<ol>
+<li>Open Tracebook in Chrome or Edge on a computer (not a phone).</li>
+<li>Press <strong>Open the sample case (synthetic)</strong>. The sample is invented data.</li>
+<li>Look at the map. Each square is one account in one month.</li>
+<li><strong>✓</strong> the statement ties out: opening balance + rows = printed closing balance, to the cent.</li>
+<li><strong>check</strong> the rows do not add up. Open it and fix the marked rows.</li>
+<li><strong>not proven</strong> a printed balance was not found. Type it in.</li>
+<li><strong>missing</strong> no statement for that month.</li>
+<li>Select any square. The statement page is on the left, its rows on the right. Point at a row to see it on the page.</li>
+</ol>
+<h2>Your own case</h2>
+<ol>
+<li><strong>Export ▾ → Close this case</strong> to leave the sample.</li>
+<li>Drop the statement PDFs on the page, or press <strong>Add statements</strong>. Text PDFs and scans both work. Drop the whole folder, or select all the PDFs in it (Ctrl+A) and drop them together. Sub-folders are read too; files that are not PDFs are ignored. A PDF that holds several months is split into one statement per month.</li>
+<li>Type the case name at the top. Set the <strong>Key date</strong> if you want spending compared before and after a date (for example the date of separation).</li>
+<li>Work down <strong>Open points</strong> on the right. Start with anything that does not tie out.</li>
+<li><strong>Export ▾ → Excel workbook</strong> when the map is clean enough for your purpose.</li>
+</ol>
+<h2>Fixing a statement that does not tie out</h2>
+<ol>
+<li>Select its square. The banner says how far off it is and which rows to check first.</li>
+<li>Compare the marked row with the page.</li>
+<li>Wrong amount or date: <strong>Edit</strong>, correct it, <strong>Save</strong>.</li>
+<li>Money in shown as money out (or the reverse): <strong>+/−</strong>.</li>
+<li>A line that is not a transaction: <strong>✕</strong>.</li>
+<li>A transaction that was not read: <strong>Add a row</strong>.</li>
+<li>The banner turns to <strong>Ties out</strong> the moment the numbers agree. Every row you touched is marked &quot;changed by hand&quot; on screen and in the workbook.</li>
+<li><strong>Undo last change</strong> steps back.</li>
+</ol>
+<h2>What the workbook contains</h2>
+<p>Read me · Tie-out (one line per statement) · Coverage · Ledger (every row with file and page) · Transfers · Outside accounts · Spending by month · Deposits by source · Before and after (if a key date is set) · Review list.</p>
+<h2>Keeping your work</h2>
+<ul>
+<li>The case stays in this browser on this computer until you close it.</li>
+<li><strong>Export ▾ → Save case file</strong> makes a backup or lets you move the case to another computer. The case file holds the rows and your changes, not the PDFs. After opening a case file, add the same PDFs again to see page images.</li>
+<li>Clearing browser data deletes the case. Save a case file first.</li>
+</ul>
+<h2>How to check that nothing is uploaded</h2>
+<p>Open the browser's developer tools (F12), choose the <strong>Network</strong> tab, then add a statement. Every request goes to the Tracebook address itself.</p>
+<h2>Limits you should know</h2>
+<ul>
+<li>A PDF that holds several accounts (a combined statement) is split at the account headings and each account is shown as its own statement, when each part can be proven on its own. If the split cannot be proven, the file stays whole with a warning and a totals-only check.</li>
+<li>Categories are keyword suggestions. Review them.</li>
+<li>Scanned pages are read by on-device OCR. Poor scans will produce rows to fix. The tie-out tells you where.</li>
+<li>English-language statements. US formats are best covered.</li>
+<li>Tracebook produces a working paper. It is not legal, tax or accounting advice.</li>
+</ul>
+<hr style="margin:40px 0;border:0;border-top:1px solid var(--rule)">
+<h2 class="guidetitle">Troubleshooting and questions</h2>
+<h2>Messages when adding files</h2>
+<table aria-label="Messages when adding files"><thead><tr><th>Message</th><th>What it means</th><th>What to do</th></tr></thead><tbody>
+<tr><td>&quot;No transactions were found. Is this a bank or card statement?&quot;</td><td>The PDF opened but no dated rows with amounts were recognised</td><td>Check it is a statement. If it is, send us the layout (bank name and a redacted page)</td></tr>
+<tr><td>&quot;This file could not be opened as a PDF.&quot;</td><td>Damaged file, or not a PDF</td><td>Download it again from the bank or re-scan</td></tr>
+<tr><td>&quot;This PDF is password-protected.&quot;</td><td>The bank locked it</td><td>Open it in a PDF reader, print to PDF without a password, add that file</td></tr>
+<tr><td>&quot;The file is empty.&quot;</td><td>Zero bytes</td><td>Get the file again</td></tr>
+<tr><td>&quot;Not a PDF.&quot;</td><td>Another file type was dropped</td><td>Only PDFs are read. Export CSV statements as PDF, or enter them elsewhere</td></tr>
+<tr><td>&quot;A file with this name is already in the case.&quot;</td><td>Same file name</td><td>Rename it if it really is a different statement</td></tr>
+<tr><td>&quot;The scan reader did not start.&quot;</td><td>The on-device OCR did not load in 45 seconds</td><td>Reload the page and add the scanned file again. Text PDFs are not affected</td></tr>
+<tr><td>&quot;The sample case could not be loaded … returned nothing&quot;</td><td>A download manager or security tool blocked a file</td><td>Pause that tool for this site, or use your own files</td></tr>
+</tbody></table>
+<h2>A statement says &quot;Does not tie out&quot;</h2>
+<p>That is the product working. Open it and compare the marked rows with the page. Common causes:</p>
+<ul>
+<li>A scan misread one digit. Edit the amount.</li>
+<li>A deposit was read as a withdrawal. Press <strong>+/−</strong>.</li>
+<li>A summary line was read as a transaction. Delete it.</li>
+<li>A transaction on a page break was not read. <strong>Add a row</strong>.</li>
+<li>The PDF holds more than one account and Tracebook could not split it (the accounts are not under clear headings with their numbers). Type the combined opening and closing balances and press <strong>Compare totals only</strong>, or print each account's pages to its own PDF.</li>
+</ul>
+<h2>A row says &quot;no date printed: date of the row above&quot;</h2>
+<p>Some banks print the date once per day. Rows under it take that date. Check the first such row against the page.</p>
+<h2>Marks added by the scan reader</h2>
+<p>Scans are read letter by letter, so the reader checks its own work against the arithmetic of the page.</p>
+<table aria-label="Marks added by the scan reader"><thead><tr><th>Mark</th><th>What it means</th><th>What to do</th></tr></thead><tbody>
+<tr><td>&quot;balance figure misread on the page: worked out from the rows&quot;</td><td>The printed balance next to this row did not fit, but the amount did: the next row continues from the amount. The balance was replaced by the calculated one</td><td>Look at the row on the page once. Nothing else is needed if the statement ties out</td></tr>
+<tr><td>&quot;date is outside the statement period: check it&quot;</td><td>The date read for this row falls well before or after the period on the statement. Usually a smudged date</td><td>Open the row, compare with the page, type the right date</td></tr>
+<tr><td>&quot;The opening balance label is damaged in the scan&quot;</td><td>A stamp or watermark covers part of the words &quot;Previous balance&quot;. The amount beside it was used</td><td>Compare the opening balance with the page. If the statement ties out, it is right</td></tr>
+<tr><td>&quot;The statement prints … of money in and … of money out, but the rows read add up to …&quot;</td><td>The statement prints total money in and total money out, and both differ from the rows by one figure. Two errors may be cancelling each other</td><td>Check the largest deposit and the largest withdrawal against the page</td></tr>
+<tr><td>&quot;decimal point not visible on the scan: read as cents, check it&quot;</td><td>The scan lost the point in an amount (&quot;42.22&quot; seen as &quot;4222&quot;). The figure sits in a column of money amounts, so it was read as 42.22</td><td>Compare the amount with the page. If the statement ties out, it is right</td></tr>
+<tr><td>&quot;the balances before and after imply … here&quot;</td><td>The printed balances around this row agree with each other but not with the amount read. Either the amount was misread, or the scan lost a whole row just above</td><td>Look at the page. Correct the amount, or add the missing row. Tracebook does not change it for you, because the two cases cannot be told apart</td></tr>
+<tr><td>&quot;Some pages were scanned at an angle and were straightened before reading&quot;</td><td>The page was crooked (a fed-in sheet or a phone photo). It was turned back before reading, and is shown straightened</td><td>Nothing, unless rows are missing</td></tr>
+</tbody></table>
+<p>A &quot;$&quot; printed in front of an amount is sometimes read as a &quot;5&quot; (&quot;$500.00&quot; seen as &quot;5500.00&quot;). The reader repairs this only when the other amounts in the same column carry a currency sign. A statement that still does not tie out stays marked &quot;Does not tie out&quot;.</p>
+<h2>The file &quot;holds 2 of 5 pages&quot;</h2>
+<p>The PDF is incomplete. Get the full statement; it cannot tie out without the missing pages.</p>
+<h2>Scans, combined files and other languages</h2>
+<table aria-label="Scans, combined files and other languages"><thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead><tbody>
+<tr><td>&quot;This PDF is a scan with a text layer added by the scanner…&quot;</td><td>Many scanners add hidden text over the picture of the page. Tracebook reads that text and, when it does not tie out, reads the picture itself as well, then keeps the better of the two</td><td>Nothing, unless the statement does not tie out</td></tr>
+<tr><td>&quot;This PDF holds 3 statements. Each is shown on its own.&quot;</td><td>Several months were scanned into one file. Each statement is split out where a page prints a new opening balance</td><td>Check the pages it lists as left out: a first page may be missing from the file</td></tr>
+<tr><td>&quot;The rows agree with each other, but the opening balance is not printed (or could not be read)…&quot;</td><td>Every row follows from the one before, but with no printed opening balance a row missing at the very start would not show. The statement is marked &quot;Not proven&quot;</td><td>Type the opening balance from the page (or from the closing balance of the month before)</td></tr>
+<tr><td>&quot;The statement prints a total of … for money in, but the rows read add up to …&quot;</td><td>A printed total disagrees with the rows</td><td>Check the rows against the page. Sometimes the bank's own total is the one that is wrong</td></tr>
+<tr><td>A page scanned upside down or sideways</td><td>The page is turned so that it reads normally, for text pages and for scans. A few words printed sideways in a margin are left out, and a page whose text runs up or down the sheet is named</td><td>Nothing, unless a page is named</td></tr>
+<tr><td>&quot;Page 2 of this PDF is a picture with no text&quot;</td><td>The file mixes text pages and scanned pages. The scanned pages are read too and put in their place</td><td>If it says the result could not be tied in, check that page: it may hold another statement</td></tr>
+<tr><td>&quot;The text in this scan was slightly crooked and was levelled before reading&quot;</td><td>A scanner's text layer follows the sheet; if the sheet went in crooked, each amount sits a little above or below its own line. The text is levelled first</td><td>Nothing</td></tr>
+<tr><td>&quot;This scanned statement prints no running balance&quot;</td><td>The total is proven, but which amount belongs to which line is not</td><td>Check a few rows against the page</td></tr>
+<tr><td>&quot;Page 3 is too crooked to read reliably&quot;</td><td>Even after straightening, the lines of text are not level</td><td>Scan that page again</td></tr>
+<tr><td>A statement in French, Dutch, Spanish or German</td><td>Month names, balance labels and European number formats (&quot;1.234,56&quot;, &quot;10 750,00 $&quot;) are understood. Only French and Dutch have been checked against real layouts</td><td>Check the first statement carefully</td></tr>
+</tbody></table>
+<h2>A statement says &quot;Not proven&quot;</h2>
+<p>&quot;Not proven&quot; means the arithmetic may well agree, but something stops it from being proof. The reason is written above the rows, with what to do:</p>
+<table aria-label="A statement says Not proven"><thead><tr><th>Reason shown</th><th>What to do</th></tr></thead><tbody>
+<tr><td>A printed opening or closing balance was not found</td><td>Type it into the field above the rows</td></tr>
+<tr><td>The opening or closing balance is not printed, so a row missing at the start or end would not show</td><td>Type the balance from the page, or from the closing balance of the month before</td></tr>
+<tr><td>A printed balance did not fit the rows and was worked out again</td><td>Check the marked rows against the page, then press <strong>I checked the marked rows against the page</strong></td></tr>
+<tr><td>The statement shows signs of both a bank account and a credit card</td><td>Press <strong>It is a bank account</strong> or <strong>It is a credit card</strong>. The two read every amount in opposite directions</td></tr>
+<tr><td>Printed totals of money in and out do not agree with the rows</td><td>Check the rows against the page. Sometimes the bank's printed total is the one that is wrong</td></tr>
+<tr><td>The subtotal printed for a heading (Purchases, Payments and Credits, Deposits...) does not agree with the rows under it</td><td>Two rows under that heading are probably misread in ways that cancel out. Check those rows against the page</td></tr>
+<tr><td>The daily balance table does not agree with the rows up to a day</td><td>A row on or before that day is probably misread. Check those rows against the page</td></tr>
+<tr><td>The file holds 2 of 5 pages and a balance comes from a &quot;carried forward&quot; line</td><td>Add the missing pages</td></tr>
+<tr><td>Amounts are printed but no transaction row could be read</td><td>Add the rows by hand</td></tr>
+<tr><td>The PDF seems to hold more than one account and could not be split</td><td>Split the PDF by account, or press <strong>Compare totals only</strong> if one combined figure is what you want</td></tr>
+</tbody></table>
+<p>Whatever you confirm by hand is recorded: the workbook's Tie-out sheet says so in its Note column.</p>
+<h2>The account or period is wrong</h2>
+<p>Edit <strong>Institution</strong>, <strong>Account, last 4</strong>, <strong>Period start</strong> and <strong>Period end</strong> above the rows. Statements with the same last 4 digits are treated as one account. When you type the period, rows whose dates were printed without a year are moved into it.</p>
+<p>When the account number could not be read (blacked out, or lost in a scan), Tracebook does not guess from the bank name alone. A statement joins an account only when it is an exact copy of one of its statements, or when its opening balance continues from another statement's closing balance. Otherwise it is kept apart, and <strong>Account number not read</strong> appears in the open points. Type the last 4 digits to put it in the right account.</p>
+<h2>Same period, different figures</h2>
+<p>Two files in one account cover the same dates but do not agree. Only one is counted (the one that ties out, if only one does) and both are named. One of them may be misread, or may belong to another account.</p>
+<h2>More than one currency</h2>
+<p>When the case holds accounts in different currencies, totals and schedules add the figures as plain numbers with no conversion, and the open points say so. The ledger, CSV and workbook have a Currency column. Transfers are never paired across currencies.</p>
+<h2>Categories look wrong</h2>
+<p>They are keyword suggestions. In <strong>Ledger</strong>, change the category on one row and every row with the same payee follows. Transfers paired between accounts keep the transfer category.</p>
+<h2>A transfer was not paired</h2>
+<p>Pairs need the same amount, opposite direction, the same currency, dates within 4 days, and either both sides read as transfers or one side names the other account. A row that names an account (for example &quot;…9034&quot;) is only ever paired with a row in that account. When several rows could pair, the best match is taken first.</p>
+<p>A row that reads like a transfer but names no account and has no partner is listed under <strong>Transfers with no partner in the case</strong>. It is counted as money in or out and keeps its large-amount mark: money that left the produced accounts is never hidden.</p>
+<h2>Page images are gone</h2>
+<p>You opened a case file. Case files hold rows, not PDFs. Add the same PDFs again; rows and your changes are kept.</p>
+<h2>Questions</h2>
+<p><strong>Is anything sent to you?</strong> No. There is no server that receives files, no account, no analytics. See &quot;How to check that nothing is uploaded&quot; in the quick start.</p>
+<p><strong>Does it use AI?</strong> No. Reading is rule-based, scans use the open-source Tesseract engine on your computer, categories are keyword rules. The same file gives the same result every time.</p>
+<p><strong>Which banks work?</strong> Any statement that prints dated rows with amounts. Tested on synthetic statements and on 16 published sample statements. Not every bank has been tried. The tie-out tells you when a layout is not read correctly.</p>
+<p><strong>Can I rely on the output in court?</strong> It is a working paper. Every row cites its file and page so that you or an expert can verify it. How it is used is for the attorney to decide.</p>
+<p><strong>What does &quot;review&quot; next to a category mean?</strong> Cash, person-to-person payments, gambling, investments and crypto, jewellery. It is a prompt to look, not a finding.</p>
+<p><strong>Which browsers?</strong> Current Chrome and Edge on Windows were tested. Firefox and Safari were not tested.</p></div></main>
+<footer><div class="wrap">Tracebook is software for organising financial records. It is not legal, tax or accounting advice. Tracebook · daly@dalywork.com</div></footer></body></html>
